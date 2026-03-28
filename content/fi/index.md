@@ -12,7 +12,7 @@ icon: i-lucide-shovel
 title: The Earth at the Turning Point
 description: Dokumentteja kaivosten vaikutuksista ympäristöön ja yhteisöihin.
 ---
-::card
+::card{.lg:w-220.h-160}
 ![soutu](/soutu.webp)
 ::
 ::
@@ -144,7 +144,7 @@ Tukirahoituksen pyynnöt ja konseptit.
 ---
 title: Avoin arkisto
 icon: i-lucide-square
-to: /fi
+to: /fi/videos
 ---
 Puolet korvauksesta videon tekijöille ja puolet osuuskunnalle arkiston ylläpitoon.
 ::

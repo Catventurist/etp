@@ -12,7 +12,9 @@ icon: i-lucide-shovel
 title: The Earth at the Turning Point
 description: Around the world a new mining boom is expanding into forests, mountains, rivers and oceans.
 ---
-![soutu](/soutu.webp){.width="200".height="200"}
+::card{.lg:w-220.h-160}
+![soutu](/soutu.webp)
+::
 ::
 
 ::h1{.text-center.text-info}

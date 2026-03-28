@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const props = defineProps({
   icon: { type: String, default: 'i-lucide-video' },
-  title: { type: String, default: 'Trailer' },
-  description: { type: String, default: 'Video' },
+  title: { type: String },
+  description: { type: String },
   video: { type: String, default: 'https://www.youtube-nocookie.com/embed/dKTxlqAd4RY' }
 })
 </script>

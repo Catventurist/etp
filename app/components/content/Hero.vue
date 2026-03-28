@@ -8,8 +8,8 @@ const props = defineProps({
 
 <template>
   <div class="flex flex-col w-full min-h-140 justify-center items-center bg-radial from-primary/20">
-    <div class="group flex flex-col text-lg items-center justify-center gap-8">
-      <h2 class="bg-linear-to-r from-success to-info bg-clip-text text-transparent text-6xl lg:mt-30 font-bold">
+    <div class="group flex flex-col text-lg text-center items-center justify-center gap-8 lg:py-14">
+      <h2 class="flex min-h-20 bg-linear-to-r from-success to-info bg-clip-text text-transparent text-6xl lg:mt-30 font-bold">
         {{ props.title }}
       </h2>
       <div class="flex flex-row items-center justify-center px-4 gap-4">
@@ -21,6 +21,7 @@ const props = defineProps({
           {{ description }}
         </p>
       </div>
+      <VideoModal />
     </div>
     <div class="flex max-w-90% flex-1 items-center justify-center px-10 lg:mt-20">
       <slot />
