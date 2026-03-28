@@ -1,6 +1,6 @@
-# Nuxt Content Starter
+## The Earth at the Turning Point
 
-Look at the [Nuxt Content documentation](https://content.nuxt.com) to learn more.
+Website for a documentary archive
 
 ## Setup
 
@@ -17,7 +17,7 @@ pnpm install
 yarn install
 
 # bun
-bun install
+bun i
 ```
 
 ## Development Server
@@ -35,7 +35,7 @@ pnpm dev
 yarn dev
 
 # bun
-bun run dev
+bun dev
 ```
 
 ## Production
