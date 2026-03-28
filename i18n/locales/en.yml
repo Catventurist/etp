@@ -1,0 +1,66 @@
+site:
+  title: 
+    The Earth at the Turning Point
+  description: Documentaries about mining and the ecological impact.
+  video: Watch Videos
+  writings: Read Writings
+  docs: Learn from Documentation
+  log: See the changes
+header:
+  home:
+    title: Home
+    description: Basic information.
+  about: 
+    title: About
+    description: Basic info of the site and project.
+  authors:
+    title: Authors
+    description: Slowly but surely growing.
+  blog: 
+    title: Blog
+    description: Writings and ideas
+  docs: 
+    title: Docs
+    description: Documentation for use
+  guides: 
+    title: Guides
+    description: How to code etc.
+  changelog: 
+    title: Changelog
+    description: Improvements made along the way.
+  videos:
+    title: Videos
+    description: Collection of interesting materials.
+  mani:
+    title: Manifesto
+    description: Priciples and guidelines.
+  error:
+    title: Page not found
+    description: We are sorry, but this page could not be found. Try reloading the page.
+  stories:
+    title: Stories
+    description: Written documentation and personal experiences.
+  trailer:
+    title: Trailer
+    description: Video documentary teaser
+    watch: Watch Trailer
+links:
+  title: Community
+  edit:
+    git: Edit in Github
+    editor: Use Editor
+  star: Star on GitHub
+  releases: Releases
+  copymd: Copy Markdown link
+  copyclip: Copied to clipboard
+  copypage: Copy page
+  viewmd: View as Markdown
+  github: Github Library
+  youtube: Youtube Channel
+  view:
+    git: Code in Github
+    you: Watch videos on Youtube
+  mode: Dark or Light mode
+  switch: Switch to
+  locale: Change the language
+  search: Search anything

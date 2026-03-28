@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@source "../../../content/**/*{md,yml}";
+
+@theme static {
+  --font-sans: "Finlandica", "sans-serif";
+  --font-display: "Arima Madurai", "display";
+  --font-mono: "Chivo Mono", "mono";
+  --font-hand: "Caveat", "handwriting";
+}

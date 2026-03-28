@@ -1,0 +1,25 @@
+<template>
+  <ClientOnly>
+    <LangSwitcher />
+    <UContentSearchButton :title="$t('links.search')" />
+    <ColorModeButton />
+    <UButton
+      :title="$t('links.view.git')"
+      color="neutral"
+      variant="ghost"
+      to="https://github.com/catventurist"
+      target="_blank"
+      icon="i-simple-icons-github"
+      aria-label="GitHub"
+    />
+    <UButton
+      :title="$t('links.view.you')"
+      color="error"
+      variant="ghost"
+      to="https://www.youtube.com/@TheEarthattheTurningPoint"
+      target="_blank"
+      icon="i-simple-icons-youtube"
+      aria-label="Youtube"
+    />
+  </ClientOnly>
+</template>

@@ -1,0 +1,65 @@
+site:
+  title: The Earth at the Turning Point
+  description: Kaivosten ympäristö-ongelmia ja ratkaisuja.
+  video: Katsele videoita
+  writings: Lue kirjoituksia
+  docs: Tutustu dokumentaatioon
+  log: Seuraa muutoksia
+header:
+  home: 
+    title: Koti
+    description: Perustietoa.
+  about: 
+    title: Tietoja
+    description: Visuaalinen esittely projektista.
+  authors:
+    title: Tekijät
+    description: Kasvaen hitaasti mutta varmasti.
+  blog: 
+    title: Julkaisut
+    description: Ideat ja ajatukset.
+  docs: 
+    title: Dokumentit
+    description: Kuinka käyttää alustaa.
+  guides: 
+    title: Oppaat
+    description: Ohjeita käyttöön.
+  changelog: 
+    title: Muutoslista
+    description: Kehittymisen aikajana.
+  videos:
+    title: Videoita
+    description: Kokoelma kiinnostavia filminpätkiä.
+  mani:
+    title: Missio
+    description: Pääpiirteet ja näkemykset.
+  error:
+    title: Sivua ei löytynyt
+    description: Harmiksemme sivu voi olla hukassa. Kokeile ladata sivu uudestaan.
+  stories:
+    title: Tarinoita
+    description: Kirjattuja kokemmuksia ja näkemyksiä.
+  trailer:
+    title: Traileri
+    description: Videodokumentin esimakua.
+    watch: Katso traileri
+links:
+  title: Yhteisö
+  edit:
+    git: Muokkaa - Github
+    editor: Muokkain
+  star: GitHub-arvostelu
+  releases: Muutokset
+  copymd: Kopioi Markdown-linkki
+  copyclip: Kopioitu leikepöydälle
+  copypage: Kopioi sivu
+  viewmd: Katso Markdown-sivuna
+  github: Github-kirjasto
+  youtube: Youtube-kanava
+  view:
+    git: Koodi löytyy Githubista
+    you: Katsele videoita Youtubessa
+  mode: Tumma tai vaalea teema
+  switch: Vaihda teemaan
+  locale: Vaihda kieltä
+  search: Etsi kaikkea
