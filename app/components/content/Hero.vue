@@ -17,12 +17,12 @@ const props = defineProps({
           :name="String(icon)"
           class="text-warning size-12 duration-600 group-hover:-rotate-10"
         />
-        <h4 class="text-2xl text-muted text-shadow-xs text-shadow-info duration-300 group-hover:text-default">
+        <p class="text-2xl text-muted text-shadow-xs text-shadow-info duration-300 group-hover:text-default">
           {{ description }}
-        </h4>
+        </p>
       </div>
     </div>
-    <div class="flex flex-1 items-center justify-center size-full px-10 lg:mt-20">
+    <div class="flex max-w-90% flex-1 items-center justify-center px-10 lg:mt-20">
       <slot />
     </div>
   </div>

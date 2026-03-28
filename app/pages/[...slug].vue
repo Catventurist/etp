@@ -32,12 +32,12 @@ const description = page.value?.seo?.description || page.value?.description
 const tocLinks = ref<PageLink[]>([{
   icon: 'i-lucide-file-pen',
   label: $t('links.edit.git'),
-  to: 'https://github.com/catventurist',
+  to: 'https://github.com/catventurist/etp',
   target: '_blank'
 }, {
   icon: 'i-lucide-star',
   label: $t('links.star'),
-  to: 'https://github.com/catventurist',
+  to: 'https://github.com/catventurist/etp',
   target: '_blank'
 /* }, {
   icon: 'simple-icons-nuxt',

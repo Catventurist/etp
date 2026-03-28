@@ -1,6 +1,6 @@
 ## The Earth at the Turning Point
 
-Website for a documentary archive
+A simple documentary archive. In Finnish and English.
 
 ## Setup
 

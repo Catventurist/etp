@@ -34,7 +34,7 @@ const links = [{
   target: '_blank'
 }, {
   label: 'Github',
-  to: 'https://github.com/catventurist',
+  to: 'https://github.com/Catventurist/etp',
   icon: 'i-simple-icons-github',
   target: '_blank'
 

@@ -42,18 +42,6 @@ useSeoMeta({
       v-if="page"
       :value="page"
     />
-    <!-- <div
-      v-else
-      class="h-screen w-full flex flex-col justify-between items-center md:py-20"
-    >
-      <p class="text-4xl text-warning">
-        404
-      </p>
-      <h1 class="text-3xl text-primary">
-        Page not found
-      </h1>
-      <p>This page requres a reload for {{ locale }} language.</p>
-    </div> -->
     <BotFooter />
   </div>
 </template>

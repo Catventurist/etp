@@ -39,4 +39,4 @@ The upcoming archive belongs to everyone, who wants to learn about this moment i
 - **Share** these videos.
 - **Join us** working on the project.
 
-[The Turning Point of the Earth] is happening now. Let us document it, **together**.
+[The Turning Point of the Earth]{.text-primary} is happening now. Let us document it, **together**.

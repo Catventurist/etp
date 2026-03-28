@@ -27,7 +27,7 @@ const items = computed<NavigationMenuItem[]>(() => [
   }
   /*  }, {
     label: $t('links.github'),
-    to: 'https://github.com/catventurist',
+    to: 'https://github.com/Catventurist/etp',
     icon: 'i-simple-icons-github',
     target: '_blank'
   }, {

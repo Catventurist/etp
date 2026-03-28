@@ -12,9 +12,7 @@ icon: i-lucide-shovel
 title: The Earth at the Turning Point
 description: Around the world a new mining boom is expanding into forests, mountains, rivers and oceans.
 ---
-::card{}
-![soutu](/soutu.webp)
-::
+![soutu](/soutu.webp){.width="200".height="200"}
 ::
 
 ::h1{.text-center.text-info}
@@ -45,7 +43,7 @@ Basic info about the project.
 ---
 title: Talvivaara Example
 icon: i-lucide-spade
-to: /en
+to: /en/stories
 ---
 The Global Mining Boom will not solve the crisis.
 ::
@@ -63,7 +61,7 @@ Mining stories around the world
 ---
 title: Waters of Our Future
 icon: i-lucide-waves
-to: /en
+to: /en/stories
 ---
 What happens to the water without oversight.
 ::
@@ -72,7 +70,7 @@ What happens to the water without oversight.
 ---
 title: Transition
 icon: i-lucide-arrow-up
-to: /en
+to: /en/stories
 ---
 From Green Transition towards Cultural-Ecological transition.
 ::
@@ -141,9 +139,9 @@ Grant requests and concepts.
 
 ::card
 ---
-title: Open Aechove
+title: Open Archive
 icon: i-lucide-square
-to: /en
+to: /en/videos
 ---
 Half of the profits goes to the maker and other for the Cooperative for maintaining the archive.
 ::

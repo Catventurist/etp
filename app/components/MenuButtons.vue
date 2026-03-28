@@ -7,7 +7,7 @@
       :title="$t('links.view.git')"
       color="neutral"
       variant="ghost"
-      to="https://github.com/catventurist"
+      to="https://github.com/Catventurist/etp"
       target="_blank"
       icon="i-simple-icons-github"
       aria-label="GitHub"
